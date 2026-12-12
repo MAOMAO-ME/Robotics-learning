@@ -3,9 +3,6 @@ import matplotlib.pyplot as plt
 from matplotlib.widgets import Slider, Button
 from matplotlib.animation import FuncAnimation
 
-from 官方程序.core import ScrewToAxis
-
-
 def vec_to_so3(omg:np.ndarray) -> np.ndarray:
     w = np.asarray(omg, dtype=float).reshape(3)
     return np.array([
